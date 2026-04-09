@@ -1,0 +1,120 @@
+/* básico */
+body {
+    font-family: 'Bebas Neue', Courier, monospace, sans-serif;
+    background-image: url('Background.png');
+    background-size: auto 300%;
+    background-repeat: repeat-x;
+    background-position: 0% center;
+    animation: backgroundScroll 60s linear infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+}
+/* Animação para o background */
+@keyframes backgroundScroll{
+        from {
+            background-position: 0% center;
+        }
+        to {
+            background-position: 100% center;
+        }
+
+}
+
+/* Box */
+.container {
+    background-color: rgba(36, 39, 38, 0.8);
+    padding: 30px;
+    border-radius:50px;
+    border: 2px solid #27caaf;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+/* Título */
+h1 {
+    color: #87fdcc;
+    margin-bottom: 20px;
+    font-size: 60px;
+}
+
+/* Labels */
+label {
+    color: #ffffff;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+/* Inputs */
+
+    /* Para Chrome, Safari, Edge e Opera */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+    /*Para Firefox*/
+input[type="number"] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+input{
+width: 100px;
+height: 20px;
+padding: 10px;
+margin-top: 5px;
+margin-bottom: 20px;
+margin-left: 20px;
+margin-right: 20px;
+border-radius: 10px;
+border: 1px solid #27caaf;
+background-color: #252525;
+color: white;
+
+}
+
+/* Botão */
+button {
+    background-color: #27caaf;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    margin-left: 20px;
+}
+button:hover {
+    background-color: #0c7772;
+}
+
+/*Resultado IMC*/
+#resultadoIMC {
+    margin-top: 20px;
+    font-size: 24px;
+    color: #ffffff;
+}
+
+/*Resultado Classificação*/
+#classificacaoIMC {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+/* Cores para classificação */
+.baixo {
+    color: #0084ff
+}
+.normal {
+    color: #29a809
+}
+.sobrepeso {
+    color: #ff9900
+}
+.obesidade {
+    color: #d40000
+}
