@@ -29,5 +29,7 @@ calcularbtn.addEventListener("click", function() {
     } else if (imc >= 30 && imc < 35) {
         classificacao.textContent = "Classificação: Obesidade";
         classificacao.classList.add("obesidade");
+    } else if (imc >= 35 && imc < 40) {
+        
     }
 });
